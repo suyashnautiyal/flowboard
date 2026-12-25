@@ -1,0 +1,12 @@
+{                                                                                                                                                              
+    "name": "@flowboard/react",                                                                                                                                  
+    "version": "0.1.0",                                                                                                                                          
+    "main": "./src/index.ts",                                                                                                                                    
+    "types": "./src/index.ts",                                                                                                                                   
+    "dependencies": {                                                                                                                                            
+      "@flowboard/core": "*"                                                                                                                                     
+    },                                                                                                                                                           
+    "peerDependencies": {                                                                                                                                        
+      "react": "^18.0.0"                                                                                                                                        
+    }                                                                                                                                                            
+  }

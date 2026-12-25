@@ -1,0 +1,15 @@
+{                                           
+    "compilerOptions": {                  
+      "strict": true,                         
+      "moduleResolution": "bundler",                                                                                                                             
+      "target": "ES2020",                     
+      "module": "ESNext",                                                                                                                                        
+      "esModuleInterop": true,                                                                                                                                   
+      "paths": {                                                                                                                                                 
+        "@flowboard/core": ["./packages/core/src/index.ts"]                                                                                                      
+      }                                                                                                                                                          
+    },                                                                                                                                                           
+    "include": [                                                                                                                                                 
+      "packages/*/src/**/*"                                                                                                                                      
+    ]                                                                                                                                                            
+  }
